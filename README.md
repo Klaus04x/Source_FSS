@@ -90,4 +90,12 @@ RewriteRule . /index.php [L]
   ![Cấu hình AllowOverride All trong httpd.conf](assets/sua_httpd.conf.jpg)
 
 ---
-> **Lưu ý:** Sau khi khôi phục, tài khoản đăng nhập website sẽ là tài khoản của bản backup.
+
+## 🔐 THÔNG TIN ĐĂNG NHẬP (DEMO)
+
+Sau khi khôi phục thành công, bạn có thể đăng nhập vào trang quản trị (`/wp-admin`) bằng tài khoản sau:
+- **User/Email:** `info.hbweb@gmail.com`
+- **Password:** `demo501.khoweb.top12345@`
+
+---
+> **Lưu ý:** Tài khoản đăng nhập website sau khi khôi phục sẽ luôn là tài khoản có trong bản backup.
