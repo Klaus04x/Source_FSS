@@ -2,6 +2,12 @@
 
 Tài liệu này hướng dẫn nhanh cách thiết lập website WordPress trên máy tính cá nhân sử dụng Laragon và khôi phục dữ liệu từ file backup `.wpress`.
 
+## 🛠 CÔNG NGHỆ SỬ DỤNG
+- **Ngôn ngữ:** PHP
+- **Cơ sở dữ liệu:** MySQL (MariaDB)
+- **Frontend:** HTML5, CSS3, JavaScript
+- **Môi trường Local:** Laragon
+
 ---
 
 ## 📥 TẢI VỀ CÁC FILE CẦN THIẾT
@@ -20,18 +26,30 @@ Tài liệu này hướng dẫn nhanh cách thiết lập website WordPress trê
 ### 2. Tạo Database bằng phpMyAdmin
 1. Trên trình duyệt, truy cập: `http://localhost/phpmyadmin`
    - *Nếu chưa có phpMyAdmin, bạn có thể nhấn chuột phải vào giao diện Laragon -> MySQL -> phpMyAdmin để cài đặt nhanh.*
+   ![Đăng nhập phpMyAdmin](assets/dang_nhap_phpmyadmin.jpg)
 2. Đăng nhập với:
    - **User:** `root`
    - **Password:** *(để trống)*
 3. Chọn tab **Databases** (Cơ sở dữ liệu).
 4. Nhập tên database mới (ví dụ: `fss_db`) và chọn collation `utf8mb4_unicode_ci`.
 5. Nhấn **Create** (Tạo).
+   ![Tạo Database](assets/tao_bang_database_moi.jpg)
 
 ### 3. Giải nén WordPress Core
 1. Tải bản WordPress mới nhất tại [wordpress.org](https://wordpress.org/download/).
 2. Giải nén file `.zip` vào thư mục: `C:\laragon\www\` (Hãy đảm bảo thư mục `www` trống hoặc xóa các file không liên quan).
 3. Đảm bảo các file như `index.php`, `wp-admin/`, `wp-content/` nằm trực tiếp trong thư mục `www`.
-4. Truy cập `http://localhost` để thực hiện các bước cài đặt WordPress cơ bản (kết nối tới Database đã tạo ở Bước 2).
+   ![Cấu trúc thư mục WordPress](assets/giai_nen_core_wp.jpg)
+4. Truy cập `http://localhost` để cài đặt WordPress:
+   - Chọn ngôn ngữ và nhấn **Let's go**.
+   - Điền thông tin kết nối Database như sau:
+     - **Database Name:** `fss_db` (Tên bạn đã tạo ở Bước 2)
+     - **Username:** `root`
+     - **Password:** *(để trống)*
+     - **Database Host:** `localhost`
+     - **Table Prefix:** `wp_`
+   ![Cấu hình WordPress Core](assets/config_web_wp_moi.jpg)
+   - Nhấn **Submit** -> **Run the installation** để hoàn tất cài đặt WordPress cơ bản.
 
 ### 4. Import file .wpress bằng All-in-One WP Migration
 Khi đã vào được giao diện quản trị WordPress (`wp-admin`):
