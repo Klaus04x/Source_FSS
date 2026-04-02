@@ -4,6 +4,12 @@ Tài liệu này hướng dẫn nhanh cách thiết lập website WordPress trê
 
 ---
 
+## 📥 TẢI VỀ CÁC FILE CẦN THIẾT
+- **Link Google Drive (Source):** [Tải về tại đây](https://drive.google.com/drive/folders/1LgUATtpHgYfs_7r5t9QKohbnP9KzQw93?usp=drive_link)
+  *(Thư mục này bao gồm core wordpress, file `.wpress`,plugin all-in-one wp migration unlimited, file database)*
+
+---
+
 ## 🚀 QUY TRÌNH 4 BƯỚC THỰC HIỆN
 
 ### 1. Cài đặt Laragon
